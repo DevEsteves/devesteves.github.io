@@ -23,9 +23,6 @@ export default function Education({ img, height, width }: EducationProps) {
                 <div className='education-detail'>
                     <p>Technologist - Systems Analysis and Development</p>
                 </div>
-                <div className='education-detail'>
-                    <p>Fev 2020 - 2022</p>
-                </div>
             </div>
         </section>
       </div>
